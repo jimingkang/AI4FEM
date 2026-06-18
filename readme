@@ -1,0 +1,10 @@
+XFEM_GROWTH=1 \
+XFEM_E_NOISE_STD=0.12 \
+XFEM_E_NOISE_SEED=1234 \
+XFEM_E_NOISE_SMOOTH_PASSES=2 \
+XFEM_UX_TOP=2.0e-4 \
+XFEM_UX_BOTTOM=-2.0e-4 \
+XFEM_UY_TOP=5.0e-4 \
+XFEM_UY_BOTTOM=-5.0e-4 \
+XFEM_GROWTH_MAX_TURN_DEG=20 \
+.venv/bin/python newqwen_static_plane_stress_xfem_crack_path_growth.py

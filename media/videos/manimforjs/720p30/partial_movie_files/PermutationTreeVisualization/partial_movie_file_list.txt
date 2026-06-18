@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/jimingkang/PycharmProjects/PythonProject/media/videos/manimforjs/720p30/partial_movie_files/PermutationTreeVisualization/122916032_3307575976_223132457.mp4'
+file 'file:/Users/jimingkang/PycharmProjects/PythonProject/media/videos/manimforjs/720p30/partial_movie_files/PermutationTreeVisualization/3288007914_2515571726_2203919328.mp4'
+file 'file:/Users/jimingkang/PycharmProjects/PythonProject/media/videos/manimforjs/720p30/partial_movie_files/PermutationTreeVisualization/3288007914_2473788836_1432879092.mp4'
+file 'file:/Users/jimingkang/PycharmProjects/PythonProject/media/videos/manimforjs/720p30/partial_movie_files/PermutationTreeVisualization/3288007914_2515571726_1952612212.mp4'
+file 'file:/Users/jimingkang/PycharmProjects/PythonProject/media/videos/manimforjs/720p30/partial_movie_files/PermutationTreeVisualization/3288007914_299293281_3141541123.mp4'
+file 'file:/Users/jimingkang/PycharmProjects/PythonProject/media/videos/manimforjs/720p30/partial_movie_files/PermutationTreeVisualization/3288007914_2515571726_1619844397.mp4'
+file 'file:/Users/jimingkang/PycharmProjects/PythonProject/media/videos/manimforjs/720p30/partial_movie_files/PermutationTreeVisualization/3288007914_3693440003_22581617.mp4'
+file 'file:/Users/jimingkang/PycharmProjects/PythonProject/media/videos/manimforjs/720p30/partial_movie_files/PermutationTreeVisualization/3288007914_548731573_1845836215.mp4'
