@@ -1,0 +1,9 @@
+{
+  "name": "freecad-web-gui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web-based GUI for generating FreeCAD Python code from prompts",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

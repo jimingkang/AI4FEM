@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FreeCAD Prompt GUI</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="window">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-badge">E</div>
+          <div>
+            <div class="brand-title">FreeCAD Prompt Studio</div>
+            <div class="brand-subtitle">Prompt to FreeCAD Python replay/FEM script</div>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="ghost-btn">Open Result</button>
+          <button class="ghost-btn">Save Image</button>
+          <button class="ghost-btn">Export Report</button>
+        </div>
+      </header>
+
+      <section class="ribbon">
+        <div class="ribbon-group">
+          <button id="exampleBtn" class="tool-btn">
+            <span class="tool-icon">✦</span>
+            <span>Example</span>
+          </button>
+          <div class="prompt-inline">
+            <label for="promptInput" class="prompt-inline-label">Prompt</label>
+            <input id="promptInput" class="prompt-inline-input" spellcheck="false" placeholder="Describe the model you want..." />
+          </div>
+          <button id="generateBtn" class="tool-btn primary">
+            <span class="tool-icon">▶</span>
+            <span>Generate</span>
+          </button>
+        </div>
+        <div class="ribbon-group compact">
+          <label><input id="nonlinearToggle" type="checkbox" checked /> Geometric nonlinear</label>
+          <label><input id="fineMeshToggle" type="checkbox" /> Fine mesh</label>
+        </div>
+      </section>
+
+      <main class="workspace">
+        <aside class="sidebar">
+          <div class="panel">
+            <div class="panel-title">Results</div>
+            <div class="tree">
+              <div class="tree-item strong">▼ generated files</div>
+              <div class="tree-item selected">generated_freecad_script.py</div>
+              <div class="tree-item strong">▼ prompt</div>
+              <div class="tree-item">parsed parameters</div>
+              <div class="tree-item">output code</div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="center-column">
+          <div class="viewport panel">
+            <div class="panel-title">Preview</div>
+            <div class="viewport-canvas">
+              <img id="previewImage" class="preview-image hidden" alt="FreeCAD preview" />
+              <div class="shape"></div>
+              <div class="legend">
+                <span>-0.908</span>
+                <div class="legend-bar blue"></div>
+                <span>0.925</span>
+                <div class="legend-bar red"></div>
+                <span>6.42</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel log-panel">
+            <div class="panel-title">Message Log</div>
+            <pre id="messageLog" class="message-log"># Frontend / Node / MCP / FreeCAD messages will appear here.</pre>
+          </div>
+        </section>
+
+        <section class="code-column">
+          <div class="panel code-panel">
+            <div class="panel-title">FreeCAD Python Output</div>
+            <div class="code-toolbar">
+              <span id="statusText">Ready.</span>
+              <div class="code-toolbar-actions">
+                <span class="hint">Web-based Node.js GUI</span>
+                <button id="runFemBtn" class="action-btn warning">RUN FEM</button>
+              </div>
+            </div>
+            <pre id="codeOutput"><code># Generated FreeCAD Python code will appear here.</code></pre>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+  </html>
